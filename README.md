@@ -6,7 +6,7 @@ A sleek, modern, and fully responsive digital ID card built with pure HTML5 and 
 
 ## 🚀 Live Demo
 
-Check out the live interactive webpage here: **[Deploy your live GitHub Pages link here]**
+Check out the live interactive webpage here: **[https://truelineofficail-hub.github.io/Dev-profile-card/]**
 
 ---
 
@@ -38,4 +38,3 @@ Check out the live interactive webpage here: **[Deploy your live GitHub Pages li
 ├── index.html     # Main structural layout file
 ├── style.css      # Custom responsive stylesheet layout
 ├── id2.jpg        # Profile avatar asset image
-└── .gitignore     # Local environment exclusion file
